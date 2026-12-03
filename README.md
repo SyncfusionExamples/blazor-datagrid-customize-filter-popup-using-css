@@ -49,11 +49,6 @@ dotnet run
 
 Open the URL displayed in the terminal after the application starts.
 
-## Project Structure
-
-* `Components/Pages/DataGridFeatures.razor` — hosts the Syncfusion Blazor DataGrid and the filter popup customization.
-* `Components/Layout/` — contains the main layout and navigation menu.
-
 ## References
 
 **Documentation**:
