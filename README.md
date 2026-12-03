@@ -17,36 +17,53 @@ This sample demonstrates how to customize the filter dialog popup dimensions for
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download the repository.
-2. Open the solution file `CustomFilterPopup.sln`.
-3. Restore all NuGet packages.
-4. Set the `CustomFilterPopup` project as the startup project if required.
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
+* Clone or download this repository.
+* Open the project (`CustomFilterPopup.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the project directory.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `CustomFilterPopup.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
-4. Open the local URL displayed in the terminal after the application starts.
+Open the URL displayed in the terminal after the application starts.
 
 ## Project Structure
 
-- `Pages/` — contains the Razor page that hosts the Syncfusion Blazor DataGrid and filter popup customization implementation.
+* `Components/Pages/DataGridFeatures.razor` — hosts the Syncfusion Blazor DataGrid and the filter popup customization.
+* `Components/Layout/` — contains the main layout and navigation menu.
+
+## References
+
+**Documentation**:
+
+* https://help.syncfusion.com/grid-sdk/blazor/data-grid/getting-started-with-server-app
+* https://help.syncfusion.com/grid-sdk/blazor/data-grid/filtering
+
+**Live example**:
+
+* https://blazor.syncfusion.com/demos/datagrid/excel-like-filter?theme=fluent2
 
 ## Support and Feedback
 
